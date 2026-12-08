@@ -1,3 +1,0 @@
-OPENAI_API_KEY="sua-chave-da-openai"
-APP_PASSWORD="senha-compartilhada-da-equipe"
-ALLOWED_ORIGIN="http://127.0.0.1:5500"
